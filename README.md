@@ -19,6 +19,7 @@ My current work at Ohio University focuses on cancer genomics, transcriptomics, 
 
 | Project | What it demonstrates |
 | --- | --- |
+| [MotifScope](https://github.com/amrutha-varshini-alur/MotifScope) · [Interactive demo](https://amrutha-varshini-alur.github.io/Amrutha-Varshini-Alur/motifscope.html) | Automated promoter motif analysis in R with Ensembl, JASPAR, FIMO and a filterable sequence viewer. |
 | [RNA-seq preprocessing & transcription factor filtering](https://github.com/amrutha-varshini-alur/RNA-Seq-Preprocessing-and-Transcription-Factor-Filtering-for-Motif-Pair-Analysis) | Python CLI, Ensembl identifier mapping, expression filtering, and candidate TF selection for downstream motif analysis. |
 | [Data science notebooks](https://github.com/amrutha-varshini-alur/Data-Science) | Exploratory genomic data analysis, graph centrality, clustering, and scientific visualizations using public GAM data. |
 
